@@ -1,0 +1,32 @@
+<html>
+<link rel = "stylesheet" href="webpageReem.css" >
+<link rel="stylesheet" href="http://code.jquery.com/mobile/1.3.1/jquery.mobile-1.3.1.min.css" />
+    <script src="http://code.jquery.com/jquery-1.9.1.min.js"></script>
+    <script src="http://code.jquery.com/mobile/1.3.1/jquery.mobile-1.3.1.min.js"></script>
+
+
+<!--Start of the First Page -->
+<body>
+<div data-role="page" id="foo">
+
+	<div data-role="header">
+		<h1>The Secret Life of Reem</h1>
+	</div><!-- /header -->
+
+	<div data-role="content">	
+		<p> Reem : The Inside Story </p>
+		<img id = "picHolder" src = "http://i20.photobucket.com/albums/b241/Lumy12/PersPhotos/SinkBailey2.jpg" ></img>
+		<p> Who is Reem? </p>
+		<p> I am actually a cat in disguise. Disguising as a human was the only way that Girls Who Code would accept me into the program. My interests include being a cat, eating food, watching Netflix, and trying to code with my little cat hands. People don't usually believe it when I tell them I'm a cat, but it's okay. I also enjoy tea, playing old video games, and long walks on the beach. </p>
+		<p>I attend Chicago Academy High School in my human alter ego. There, I am a part of several organizations and play softball. I hold positions on the Student Council, which is my stepping stone to make cats the dominante race on Earth. I am also part of the Student in Action, the biggest leadership group in the city, allowing for my training as a dictator to continue. My acceptance to the University of Chicago will secure the ruling of cats and will crush the Earthlings.</p>
+		<p>To go to college, my incredibly intelligent cat brain has hatched a plan: attend the Girls Who Code Immersion Program, be a Chicago Scholar, and use my wits to charm the whiskers of the college admissions board (they also happen to be cats). </h4> 	
+		
+		<p> Check Out My Other Work <a href="#bar">Here</a></p>
+		<p> City Scroller - By Jasmine and Reem </p>
+	 <script src="https://www.khanacademy.org/computer-programming/cityscroll-jasminereem/5314577458921472/embed.js?editor=yes&amp;buttons=yes&amp;author=yes&amp;embed=yes"></script> <p>Made using: <a href="http://www.khanacademy.org/computer-programming">Khan Academy Computer Science</a>.</p> 
+	</div><!-- /content -->
+
+	<div data-role="footer">
+		<h4></h4>
+	</div><!-- /footer -->
+</div>

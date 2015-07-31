@@ -22,11 +22,3 @@
 		<p>To go to college, my incredibly intelligent cat brain has hatched a plan: attend the Girls Who Code Immersion Program, be a Chicago Scholar, and use my wits to charm the whiskers of the college admissions board (they also happen to be cats). </h4> 	
 		
 		<p> Check Out My Other Work <a href="#bar">Here</a></p>
-		<p> City Scroller - By Jasmine and Reem </p>
-	 <script src="https://www.khanacademy.org/computer-programming/cityscroll-jasminereem/5314577458921472/embed.js?editor=yes&amp;buttons=yes&amp;author=yes&amp;embed=yes"></script> <p>Made using: <a href="http://www.khanacademy.org/computer-programming">Khan Academy Computer Science</a>.</p> 
-	</div><!-- /content -->
-
-	<div data-role="footer">
-		<h4></h4>
-	</div><!-- /footer -->
-</div>
